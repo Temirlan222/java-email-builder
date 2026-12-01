@@ -1,5 +1,4 @@
-
-# Email Builder Project
+# Java Email Builder
 
 This project demonstrates the Builder Design Pattern in Java.
 
@@ -21,4 +20,4 @@ The Director contains predefined email configurations and works only with the `E
 
 ## Run
 
-Run `Main.java`.
+Run the `Main` class in IntelliJ IDEA. The demo builds two representations of an email; it does not send either one.
